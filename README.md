@@ -12,6 +12,7 @@ Satellitenbild. Persönliche Fotos sieht nur der
 Besitzer, gemeinsame Fotos richten sich nach den **Ordnerrechten in DSM**.
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-☕-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/lapalutschi)
+[![Installieren über paket.lapalutschi.de](https://img.shields.io/badge/Paket--Zentrum-paket.lapalutschi.de-2b6cb0?style=for-the-badge&logo=synology&logoColor=white)](#installation-auf-der-synology)
 
 Dir gefällt der Foto-Globus? Über einen Kaffee freue ich mich – die App bleibt natürlich kostenlos.
 
@@ -94,15 +95,22 @@ Dir gefällt der Foto-Globus? Über einen Kaffee freue ich mich – die App blei
 Voraussetzung: DSM 7 und Python 3 (im Paket-Zentrum „Python 3.9“ oder neuer von SynoCommunity).
 Ein Paket für alle Modelle: Intel/AMD sowie ARMv8 und ARMv7.
 
-1. Unter [Releases](https://github.com/rinkelzz/foto-globus/releases) die Datei `fotoglobus-…-noarch.spk` herunterladen.
-2. DSM → **Paket-Zentrum** → **Manuelle Installation** → Datei wählen. Im Assistenten ein Passwort für das lokale
+1. **Paketquelle einrichten (einmalig, empfohlen):** DSM → **Paket-Zentrum** → **Einstellungen**
+   - **Allgemein → Vertrauensebene:** „Beliebiger Herausgeber“ (die Pakete sind nicht von Synology signiert),
+   - **Paketquellen → Hinzufügen:** Name `Lapalutschi Apps`, Ort `https://paket.lapalutschi.de`.
+2. Im Paket-Zentrum unter **Community** „Foto-Globus“ auswählen → **Installieren**. Updates erscheinen danach
+   automatisch dort – ebenso alle anderen Lapalutschi-Apps.
+
+   *Ohne Internet:* unter [Releases](https://github.com/rinkelzz/foto-globus/releases) die neueste `fotoglobus-…-noarch.spk` herunterladen →
+   Paket-Zentrum → **Manuelle Installation** → SPK auswählen → Hinweis zu Drittanbieter-Paketen bestätigen.
+3. Im Assistenten ein Passwort für das lokale
    Konto `admin` vergeben (nur für die Einstellungen, falls die DSM-Anmeldung einmal nicht klappt).
-3. **Leserechte geben** – das ist wichtig, sonst findet der Foto-Globus nichts:
+4. **Leserechte geben** – das ist wichtig, sonst findet der Foto-Globus nichts:
    Systemsteuerung → **Freigegebener Ordner** → `photo` → Bearbeiten → **Berechtigungen** → oben in der Liste
    **„Interner Systembenutzer“** wählen → bei `fotoglobus` den Haken bei **Schreibgeschützt** setzen → Speichern.
    („Schreibgeschützt“ heißt in DSM: nur lesen – mehr braucht der Foto-Globus nicht.) Dasselbe für `homes`, wenn auch die
    persönlichen Fotos (`homes/<benutzer>/Photos`) auf den Globus sollen.
-4. Den Foto-Globus im DSM-Hauptmenü öffnen. Direkt nach der Installation sucht er einmal nach Fotos; den Stand
+5. Den Foto-Globus im DSM-Hauptmenü öffnen. Direkt nach der Installation sucht er einmal nach Fotos; den Stand
    siehst du als Admin unter **☰ → Einstellungen → Suche**.
 
 Die App läuft auf Port **8790** (änderbar, siehe unten) und ist aus Sicherheitsgründen **nur auf der NAS selbst**
