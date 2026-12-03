@@ -2,6 +2,14 @@
 
 Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.5.3] – 2026-12-03
+
+### Sicherheit
+- **Schutz vor Clickjacking:** Seiten und API-Antworten dürfen nur noch von der App selbst in einen Rahmen geladen
+  werden (`frame-ancestors 'self'`, `X-Frame-Options`). Das DSM-Fenster läuft über `app.cgi` und ist nicht betroffen.
+- **DSM-Fenster (`app.cgi`):** ändernde Anfragen von fremden Webseiten (`Sec-Fetch-Site`/`Origin`) werden abgelehnt –
+  zusätzlich zum CSRF-Schutz (SynoToken) von DSM.
+
 ## [0.5.2] – 2026-12-03
 
 ### Neu
@@ -103,6 +111,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versi
 - DSM-Fenster mit Single Sign-on, Anmeldung mit DSM-Konto (inkl. 2FA), vier Designs, Firmenname und Logo,
   nächtliche Sicherung mit Wiederherstellen, Änderungsprotokoll, Updates übers Paket-Zentrum, Port änderbar.
 
+[0.5.3]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.3
 [0.5.2]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.2
 [0.5.1]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.1
 [0.5.0]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.0
