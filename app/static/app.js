@@ -1010,7 +1010,14 @@ async function tabUpdates(body) {
     body.innerHTML = `<p>Installiert: <b>${esc(u.installed)}</b> · Neueste: <b>${esc(u.latest || "–")}</b>
       ${u.update_available ? '<span class="ok"> – Update verfügbar</span>' : ""}</p>
       <p class="muted small">Updates kommen übers Paket-Zentrum. Einmalig als Paketquelle eintragen:
-        Paket-Zentrum → Einstellungen → Paketquellen → Hinzufügen → <code>${esc(u.source_url)}</code></p>
+        Paket-Zentrum → Einstellungen → Paketquellen → Hinzufügen → Name <code>Lapalutschi Apps</code>,
+        Ort <code>${esc(u.feed_url)}</code><br>
+        Eine Quelle für alle Lapalutschi-Apps – im Paket-Zentrum unter <b>Community</b> sind dann auch die anderen Apps
+        zu sehen und mit einem Klick installierbar. Die NAS braucht dafür Internet.</p>
+      <details class="muted small"><summary>Ohne Internet: die App als eigene Paketquelle</summary>
+        Statt der zentralen Quelle geht auch Name <code>Foto-Globus</code>, Ort <code>${esc(u.source_url)}</code> – nur diese
+        App, und nur solange sie läuft. Bitte nicht beide Quellen gleichzeitig eintragen, sonst erscheint die App doppelt.
+        Setzt ein DSM-Update (z. B. auf Xpenology/Arc) die Paketquellen zurück, einfach neu eintragen.</details>
       ${u.error ? `<p class="err">${esc(u.error)}</p>` : ""}
       <button id="uCheck">Jetzt prüfen</button>`;
     $("uCheck").addEventListener("click", async () => { $("uCheck").disabled = true; show(await api("updates/check", { method: "POST" })); });

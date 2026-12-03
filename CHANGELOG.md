@@ -2,6 +2,14 @@
 
 Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.5.2] – 2026-12-03
+
+### Neu
+- **Zentrale Paketquelle `https://paket.lapalutschi.de`** – jedes Release landet zusätzlich dort (per FTPS aus GitHub
+  Actions). Eine Quelle für alle Lapalutschi-Apps: Im Paket-Zentrum sind sie unter *Community* zu sehen und
+  lassen sich dort auch neu installieren. Der Hinweis unter *Updates* empfiehlt jetzt diese Quelle; die
+  eingebaute Paketquelle `http://127.0.0.1:8790/spk` bleibt als Variante ohne Internet erhalten.
+
 ## [0.5.1] – 2026-11-09
 
 ### Sicherheit
@@ -95,6 +103,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versi
 - DSM-Fenster mit Single Sign-on, Anmeldung mit DSM-Konto (inkl. 2FA), vier Designs, Firmenname und Logo,
   nächtliche Sicherung mit Wiederherstellen, Änderungsprotokoll, Updates übers Paket-Zentrum, Port änderbar.
 
+[0.5.2]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.2
 [0.5.1]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.1
 [0.5.0]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.0
 [0.4.0]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.4.0

@@ -146,8 +146,11 @@ Synology-Update nicht mehr, öffnet sich Synology Photos im richtigen Bereich st
 
 ## Updates, Sicherung, Port
 
-- **Updates:** Einmalig im Paket-Zentrum → Einstellungen → Paketquellen die Adresse `http://127.0.0.1:8790/spk`
-  hinzufügen. Danach bietet das Paket-Zentrum neue Versionen selbst an.
+- **Updates:** Einmalig im Paket-Zentrum → Einstellungen → Paketquellen hinzufügen: Name `Lapalutschi Apps`,
+  Ort `https://paket.lapalutschi.de` – eine Quelle für alle Lapalutschi-Apps (im Paket-Zentrum unter *Community*,
+  dort auch neu installierbar; die NAS braucht dafür Internet). Ohne Internet geht stattdessen die eingebaute Quelle
+  `http://127.0.0.1:8790/spk` (nur diese App, solange sie läuft) – bitte nicht beide gleichzeitig eintragen.
+  Danach bietet das Paket-Zentrum neue Versionen selbst an.
 - **Sicherung:** Jede Nacht (Uhrzeit einstellbar) – im Paketordner (die letzten 7) und auf Wunsch in einem
   freigegebenen Ordner wie `/volume1/backup/fotoglobus`, den Hyper Backup mitsichern kann. Der Paketbenutzer
   `fotoglobus` braucht dort **Lesen/Schreiben** (Berechtigungen → „Interner Systembenutzer“). Diesen Ordner **nur
