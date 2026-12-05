@@ -99,6 +99,11 @@ async function loadBranding() {
 async function start() {
   state.me = await api("me");
   if (window.fgTheme) fgTheme(state.me.theme_effective || "classic");
+  // „Problem melden“: GitHub-Issue mit App-, DSM- und Python-Version plus aktuellem Design
+  if (state.me.report_url && document.getElementById("bugLink")) {
+    const design = { classic: "Klassisch", dsm: "Synology DSM", dark: "Dunkel", warm: "Warm & groß" }[state.me.theme_effective] || "";
+    document.getElementById("bugLink").href = state.me.report_url + (design ? "&design=" + encodeURIComponent(design) : "");
+  }
   $("loginView").classList.add("hidden");
   $("appView").classList.remove("hidden");
   $("who").textContent = `${state.me.display_name}${state.me.is_admin ? " · Admin" : ""}${state.me.via_dsm ? " · über DSM" : ""}`;

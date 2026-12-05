@@ -2,6 +2,16 @@
 
 Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versioning](https://semver.org/lang/de/).
 
+## [0.6.0] – 2026-12-05
+
+### Neu
+- **🐞 Problem melden**: öffnet ein GitHub-Issue, in dem App-, DSM- und Python-Version sowie das Design schon
+  eingetragen sind. Neue Issue-Vorlagen „Fehler melden“ und „Idee oder Wunsch“ mit Hinweis, keine persönlichen
+  Daten einzutragen; Kunden werden aufs Support-Portal verwiesen.
+
+### Behoben
+- `opentelemetry-api` 1.46 (kommt mit neuem FastAPI) brach jede Anfrage – wird über `constraints.txt` ausgeschlossen.
+
 ## [0.5.3] – 2026-12-03
 
 ### Sicherheit
@@ -111,6 +121,7 @@ Alle nennenswerten Änderungen an diesem Projekt. Versionen nach [Semantic Versi
 - DSM-Fenster mit Single Sign-on, Anmeldung mit DSM-Konto (inkl. 2FA), vier Designs, Firmenname und Logo,
   nächtliche Sicherung mit Wiederherstellen, Änderungsprotokoll, Updates übers Paket-Zentrum, Port änderbar.
 
+[0.6.0]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.6.0
 [0.5.3]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.3
 [0.5.2]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.2
 [0.5.1]: https://github.com/rinkelzz/foto-globus/releases/tag/v0.5.1
